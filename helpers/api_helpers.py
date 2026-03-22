@@ -15,8 +15,9 @@ def random_rating():
 
 def create_serial(name_length=8):
     """Создает словарь с случайным именем и рейтингом сериала"""
+    name = generate_random_string(name_length)
     return {
-        "name": generate_random_string(name_length),
+        "name": name,
         "photo": "https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/21324634-7afd-4443-8ac4-5c4097ac5b6c/600x900",
         "rating": random_rating(),
         "status": "watched",
