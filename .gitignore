@@ -11,3 +11,7 @@ __pycache__/
 
 # Переменные окружения
 .env
+
+# Результаты allure
+allure-report
+allure-results
