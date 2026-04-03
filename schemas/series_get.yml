@@ -1,0 +1,29 @@
+type: array
+items:
+  type: object
+  properties:
+    id:
+      type: integer
+    name:
+      type: string
+    photo:
+      anyOf:
+        - type: string
+          minLength: 1
+          format: uri
+        - type: "null"
+    rating:
+      anyOf:
+        - type: integer
+        - type: "null"
+    status:
+      type: string
+      enum: ["watching", "watched", "will_watch"]
+    review:
+      anyOf:
+        - type: string
+        - type: "null"
+  required:
+    - id
+    - name
+    - status
