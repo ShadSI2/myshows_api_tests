@@ -1,4 +1,3 @@
-import requests
 from config.api_config import BASE_URL, API_VERSION
 import random
 import string

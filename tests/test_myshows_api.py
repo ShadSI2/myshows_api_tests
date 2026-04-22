@@ -1,5 +1,4 @@
 import pytest
-import requests
 import allure
 from http import HTTPStatus
 from jsonschema import validate
